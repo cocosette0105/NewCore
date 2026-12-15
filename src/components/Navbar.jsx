@@ -16,7 +16,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6 lg:px-8">
         <a href="#inicio" className="flex items-center gap-3 focus:outline-none">
           <img
-            src="/assets/logo/01_imagotipo_color_horizontal.svg"
+            src="./assets/logo/01_imagotipo_color_horizontal.svg"
             alt="Logotipo oficial de NewCore"
             className="h-9 w-auto sm:h-10"
           />

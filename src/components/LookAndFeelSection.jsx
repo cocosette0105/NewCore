@@ -236,7 +236,7 @@ export default function LookAndFeelSection() {
                   Lámina Técnica Oficial (Retícula, Mínimos y Prohibiciones)
                 </h4>
                 <a
-                  href="/assets/logo/10_lamina_tecnica_logotipo.png"
+                  href="./assets/logo/10_lamina_tecnica_logotipo.png"
                   target="_blank"
                   rel="noreferrer"
                   className="text-xs font-bold text-[#1746A2] underline"
@@ -245,7 +245,7 @@ export default function LookAndFeelSection() {
                 </a>
               </div>
               <img
-                src="/assets/logo/10_lamina_tecnica_logotipo.png"
+                src="./assets/logo/10_lamina_tecnica_logotipo.png"
                 alt="Lámina técnica del logotipo NewCore Propuesta B"
                 className="w-full rounded-xl border border-slate-200 shadow-sm"
               />
@@ -274,7 +274,7 @@ export default function LookAndFeelSection() {
                     ✕
                   </span>
                   <img
-                    src="/assets/logo/01_imagotipo_color_horizontal.svg"
+                    src="./assets/logo/01_imagotipo_color_horizontal.svg"
                     alt={bad.title}
                     className={`h-10 w-auto ${
                       bad.mode === 'stretch'
@@ -576,7 +576,7 @@ export default function LookAndFeelSection() {
               <div className="rounded-2xl border border-slate-300 bg-white p-4 shadow-sm">
                 <div className="flex items-center justify-between border-b border-slate-100 pb-2">
                   <img
-                    src="/assets/logo/01_imagotipo_color_horizontal.svg"
+                    src="./assets/logo/01_imagotipo_color_horizontal.svg"
                     alt="Portal NewCore"
                     className="h-5 w-auto"
                   />
@@ -609,7 +609,7 @@ export default function LookAndFeelSection() {
               <div className="mx-auto w-44 rounded-3xl border-4 border-slate-800 bg-[#3B0A5A] p-3 text-white shadow-md">
                 <div className="flex items-center justify-between">
                   <img
-                    src="/assets/logo/08_isotipo_color.svg"
+                    src="./assets/logo/08_isotipo_color.svg"
                     alt="App"
                     className="h-5 w-5 rounded bg-white p-0.5"
                   />
@@ -632,7 +632,7 @@ export default function LookAndFeelSection() {
               </div>
               <div className="mx-auto flex w-52 flex-col items-center rounded-2xl border border-slate-200 bg-white p-4 shadow-sm">
                 <img
-                  src="/assets/logo/02_imagotipo_color_vertical.svg"
+                  src="./assets/logo/02_imagotipo_color_vertical.svg"
                   alt="Carnet"
                   className="h-20 w-20"
                 />

@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-4 py-12 sm:flex-row sm:items-center sm:px-6 lg:px-8">
         <div>
           <img
-            src="/assets/logo/03b_imagotipo_negativo_violeta_transparente.svg"
+            src="./assets/logo/03b_imagotipo_negativo_violeta_transparente.svg"
             alt="NewCore"
             className="h-10 w-auto"
           />

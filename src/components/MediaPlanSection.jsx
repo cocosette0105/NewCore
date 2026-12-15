@@ -132,7 +132,7 @@ export default function MediaPlanSection() {
             {/* Perfil simulado de Instagram */}
             <div className="mb-6 flex flex-col items-start gap-5 rounded-2xl border border-slate-200 bg-[#F8FAFC] p-5 sm:flex-row sm:items-center">
               <img
-                src="/assets/logo/09_isotipo_avatar_violeta.png"
+                src="./assets/logo/09_isotipo_avatar_violeta.png"
                 alt="Avatar @newcore.ve"
                 className="h-20 w-20 rounded-full border-2 border-[#FF731D] p-0.5 shadow-sm"
               />
@@ -204,7 +204,7 @@ export default function MediaPlanSection() {
                   <div className="flex items-center justify-between border-b border-slate-200 bg-white p-3.5">
                     <div className="flex items-center gap-2.5">
                       <img
-                        src="/assets/logo/09_isotipo_avatar_violeta.png"
+                        src="./assets/logo/09_isotipo_avatar_violeta.png"
                         alt="NewCore LinkedIn"
                         className="h-9 w-9 rounded-lg"
                       />

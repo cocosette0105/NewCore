@@ -87,7 +87,7 @@ export default function Hero() {
               </div>
               <div className="flex flex-col items-center rounded-2xl bg-[#3B0A5A]/70 p-6 text-center">
                 <img
-                  src="/assets/logo/03b_imagotipo_negativo_violeta_transparente.svg"
+                  src="./assets/logo/03b_imagotipo_negativo_violeta_transparente.svg"
                   alt="Imagotipo NewCore Núcleo Prismático"
                   className="h-20 w-auto"
                 />
