@@ -266,7 +266,7 @@ Con NewCore, automatizas registros, validación de cupos y comprobantes en minut
 
 Los cuellos de botella en control de estudios afectan directamente la percepción de calidad de estudiantes y docentes. En NewCore desarrollamos módulos de inscripción web y móvil resilientes ante alta concurrencia y baja conectividad.
 
-Solicite hoy un diagnóstico técnico sin costo para su dirección de TI o secretaría académica en el enlace de nuestra bio.
+Solicite hoy un diagnóstico técnico sin costo para su dirección de TI o secretaría académica en el enlace de nuestro perfil.
 
 #GestiónUniversitaria #TransformaciónDigital #EducaciónSuperiorVenezuela #NewCore`},{id:3,code:"03",title:"1 Campus. 3 Ejes Conectados.",image:"./assets/posts/post_03_tres_ejes_campus.png",platforms:["Instagram","LinkedIn"],pillar:"Esencia Prisma",format:"Ecosistema 3 Ejes del Campus",webStyle:"Informativo",approach:"Marketing de Contenidos",funnel:"Atracción",objective:"Explicar los 3 módulos (Académico, Administrativo y Comunicación).",kpis:["Guardados","Comentarios sobre eje prioritario","Visitas al perfil"],igCopy:`1 Campus. 3 Ejes Conectados. 🌐🔺
 
