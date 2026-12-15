@@ -3,7 +3,7 @@ export const BRAND_META = {
   author: 'Josue Carrero',
   slogan: 'Transformamos la complejidad universitaria en soluciones claras.',
   promise:
-    'Entregar aplicaciones web y móviles confiables, intuitivas y adaptadas a la realidad universitaria venezolana, capaces de convertir procesos lentos y fragmentados en experiencias académicas ágiles y transparentes desde el primer día.',
+    'Desarrollamos aplicaciones web y móviles confiables, intuitivas y adaptadas a la realidad universitaria venezolana, capaces de convertir procesos lentos y fragmentados en experiencias académicas ágiles y transparentes desde el primer día.',
   origin:
     'Fusiona New (innovación tecnológica continua) con Core (el núcleo operativo que sostiene a cada institución educativa), inspirado en el experimento del prisma de Isaac Newton (1660): así como el cristal descompone un haz complejo en un espectro ordenado de colores, NewCore transforma problemas institucionales dispersos en software claro y modular.',
   classification: [
@@ -33,7 +33,7 @@ export const IDENTITY_AXES = [
     id: 'grafica',
     title: 'Identidad Gráfica',
     accent: '#1746A2',
-    summary: 'Imagotipo Núcleo Prismático (Propuesta B), paleta jerarquizada 60-30-10 y dupla tipográfica Montserrat + Inter.',
+    summary: 'Imagotipo Núcleo Prismático, paleta jerarquizada 60-30-10 y dupla tipográfica Montserrat + Inter.',
   },
   {
     id: 'comunicacional',
@@ -201,7 +201,7 @@ export const PROSUMER_APPROACH = {
   pillars: [
     {
       title: 'Interactividad (Respuesta del Sistema — Quiñones, 2005)',
-      badge: 'Web Interactiva Vercel',
+      badge: 'Brand Book Web Interactivo',
       desc: 'En el Brand Book + Simulador de Feed de NewCore, el visitante no lee láminas pasivas: copia códigos cromáticos HEX/RGB/CMYK en un clic, prueba tipografías en vivo, inspecciona la retícula del logotipo y navega por el simulador de Instagram y LinkedIn.',
     },
     {
@@ -213,7 +213,7 @@ export const PROSUMER_APPROACH = {
 };
 
 export const LOGO_JUSTIFICATION = {
-  title: 'Propuesta B — Núcleo Prismático (Oficial)',
+  title: 'Núcleo Prismático (Identidad Oficial)',
   intro:
     'El identificador de NewCore reinterpreta el prisma triangular de Isaac Newton (1660) fusionándolo con el concepto de Core (núcleo tecnológico).',
   coreMeaning:
@@ -436,7 +436,7 @@ export const POSTS_GRID = [
     approach: 'Redacción Publicitaria',
     funnel: 'Conversión',
     objective: 'Impulsar clics hacia la web interactiva / demostración del producto.',
-    kpis: ['CTR hacia enlace Vercel', 'Sesiones en web interactiva', 'Tiempo en página'],
+    kpis: ['CTR hacia web interactiva', 'Sesiones en web interactiva', 'Tiempo en página'],
     igCopy: `No te lo imagines: pruébalo en vivo. ⚡📱\n\nYa está disponible nuestro ecosistema interactivo de marca y experiencia digital. Descubre cómo NewCore unifica portal web directivo y aplicación móvil estudiantil con velocidad, claridad y diseño de alto nivel.\n\n🔗 Haz clic en el enlace de la bio ahora y navega por la experiencia NewCore.\n\n#EfectoPrisma #NewCore #UXEducativo #AppUniversitaria #SoftwareVenezuela`,
     liCopy: `¿Cómo luce una experiencia universitaria pensada desde cero para web y móvil?\n\nHabilitamos el acceso interactivo a nuestra guía digital y arquitectura visual para que rectores, decanos y directores de tecnología evalúen de primera mano nuestros estándares de interfaz, usabilidad y claridad operativa.\n\nIngrese al enlace de nuestro perfil para explorar la experiencia interactiva de NewCore.\n\n#UXUI #EdTech #TransformaciónDigital #NewCore #SoftwareUniversitario`,
   },
@@ -511,7 +511,7 @@ export const GOVERNANCE_DATA = {
     { name: 'Meta Business Suite', category: 'Redes Sociales', role: 'Programación de publicaciones y analítica nativa en Instagram.' },
     { name: 'Metricool', category: 'Analítica Cruzada', role: 'Consolidación comparativa de métricas entre Instagram y LinkedIn.' },
     { name: 'Mailchimp', category: 'Email Marketing B2B', role: 'Boletines a rectores y seguimiento de open rate y clics a demos.' },
-    { name: 'Google Analytics 4', category: 'Analítica Web', role: 'Medición de sesiones y eventos interactivos dentro de la web en Vercel.' },
+    { name: 'Google Analytics 4', category: 'Analítica Web', role: 'Medición de sesiones y eventos interactivos dentro de la web interactiva.' },
     { name: 'ClickUp + Google Drive', category: 'Colaboración', role: 'Calendario editorial, control de versiones y aprobación de artes.' },
   ],
   roles: [
@@ -521,7 +521,7 @@ export const GOVERNANCE_DATA = {
   ],
   kpiLevels: [
     { level: '1. Rendimiento del Contenido', metrics: 'Alcance, tasa de interacción (engagement rate), guardados (posts 04 y 08), compartidos y comentarios en encuestas (post 06).' },
-    { level: '2. Rendimiento del Canal', metrics: 'Crecimiento de seguidores cualificados en Instagram y LinkedIn, tráfico referido hacia la web en Vercel y tasa de apertura en Mailchimp.' },
+    { level: '2. Rendimiento del Canal', metrics: 'Crecimiento de seguidores cualificados en Instagram y LinkedIn, tráfico referido hacia la web interactiva y tasa de apertura en Mailchimp.' },
     { level: '3. Rendimiento del Objetivo', metrics: 'Número de leads directivos captados, solicitudes de diagnóstico/demo (posts 02, 05 y 09), tasa de conversión a piloto y ROI.' },
   ],
   communityProtocol: [

@@ -45,7 +45,7 @@ export default function MediaPlanSection() {
       <div className="mb-10 flex flex-col gap-3 border-b border-slate-200 pb-6 md:flex-row md:items-end md:justify-between">
         <div>
           <span className="inline-block rounded-full bg-[#FF731D]/15 px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-[#C2410C]">
-            Tercera Parte · 8 Puntos (Mayor Peso)
+            Tercera Parte
           </span>
           <h2 className="mt-2 font-heading text-3xl font-extrabold text-[#3B0A5A] sm:text-4xl">
             Plan de Medios Digitales y Simulador
@@ -332,7 +332,7 @@ export default function MediaPlanSection() {
                   </td>
                   <td className="px-3 py-3">
                     <span
-                      className={`rounded-full px-2.5 py-0.5 font-semibold ${
+                      className={`inline-block whitespace-nowrap rounded-full px-2.5 py-0.5 font-semibold ${
                         p.approach === 'Redacción Publicitaria'
                           ? 'bg-[#FF731D]/15 text-[#C2410C]'
                           : 'bg-[#5F9DF7]/15 text-[#1746A2]'

@@ -49,14 +49,14 @@ export default function LookAndFeelSection() {
         <div className="mb-10 flex flex-col gap-3 border-b border-slate-200 pb-6 md:flex-row md:items-end md:justify-between">
           <div>
             <span className="inline-block rounded-full bg-[#5F9DF7]/20 px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-[#1746A2]">
-              Segunda Parte · 4 Puntos
+              Segunda Parte
             </span>
             <h2 className="mt-2 font-heading text-3xl font-extrabold text-[#3B0A5A] sm:text-4xl">
               Look & Feel — Guía Visual Interactiva
             </h2>
           </div>
           <p className="max-w-xl text-sm text-slate-600">
-            Logotipo oficial <strong>Propuesta B (Núcleo Prismático)</strong>, normativa técnica, paleta cromática 60-30-10 con copiado instantáneo y sistema tipográfico Montserrat + Inter.
+            Logotipo oficial <strong>Núcleo Prismático</strong>, normativa técnica, paleta cromática 60-30-10 con copiado instantáneo y sistema tipográfico Montserrat + Inter.
           </p>
         </div>
 
@@ -246,7 +246,7 @@ export default function LookAndFeelSection() {
               </div>
               <img
                 src="./assets/logo/10_lamina_tecnica_logotipo.png"
-                alt="Lámina técnica del logotipo NewCore Propuesta B"
+                alt="Lámina técnica del logotipo oficial NewCore Núcleo Prismático"
                 className="w-full rounded-xl border border-slate-200 shadow-sm"
               />
             </div>

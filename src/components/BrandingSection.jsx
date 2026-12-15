@@ -42,7 +42,7 @@ export default function BrandingSection() {
       <div className="mb-10 flex flex-col gap-3 border-b border-slate-200 pb-6 md:flex-row md:items-end md:justify-between">
         <div>
           <span className="inline-block rounded-full bg-[#3B0A5A]/10 px-3 py-1 font-heading text-xs font-bold uppercase tracking-wider text-[#3B0A5A]">
-            Primera Parte · 4 Puntos
+            Primera Parte
           </span>
           <h2 className="mt-2 font-heading text-3xl font-extrabold text-[#3B0A5A] sm:text-4xl">
             Branding e Identidad Estratégica
@@ -93,6 +93,26 @@ export default function BrandingSection() {
             <h4 className="font-heading text-sm font-bold text-[#FFE178]">Visión</h4>
             <p className="mt-1 text-xs leading-relaxed text-slate-100">{BRAND_META.vision}</p>
           </div>
+        </div>
+      </div>
+
+      {/* 1b. Eslogan y Promesa de Marca */}
+      <div className="mt-6 grid gap-4 rounded-3xl border border-[#3B0A5A]/15 bg-gradient-to-r from-[#3B0A5A] to-[#1746A2] p-6 text-white shadow-sm md:grid-cols-12">
+        <div className="md:col-span-5 md:border-r md:border-white/20 md:pr-6">
+          <span className="font-heading text-[11px] font-bold uppercase tracking-widest text-[#FFE178]">
+            Eslogan
+          </span>
+          <p className="mt-1.5 font-heading text-lg font-extrabold leading-snug sm:text-xl">
+            «{BRAND_META.slogan}»
+          </p>
+        </div>
+        <div className="md:col-span-7 md:pl-2">
+          <span className="font-heading text-[11px] font-bold uppercase tracking-widest text-[#93C5FD]">
+            Promesa de Marca
+          </span>
+          <p className="mt-1.5 text-xs leading-relaxed text-slate-100 sm:text-sm">
+            {BRAND_META.promise}
+          </p>
         </div>
       </div>
 
@@ -147,7 +167,7 @@ export default function BrandingSection() {
         <div className="flex flex-col gap-4 border-b border-slate-200 pb-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h3 className="font-heading text-2xl font-extrabold text-[#3B0A5A]">
-              Análisis FODA Corporativo (100 % Marca)
+              Análisis FODA Corporativo
             </h3>
             <p className="mt-1 text-xs text-slate-600">
               Atributos empresariales EdTech en el sector de educación superior venezolano. Filtra para analizar el plano interno o externo:
@@ -242,7 +262,7 @@ export default function BrandingSection() {
         <div className="border-b border-slate-200 bg-[#F8FAFC] p-6">
           <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#1746A2]">
             <Target className="h-4 w-4 text-[#FF731D]" />
-            Segmentación Estratégica (Modelo Slack del Curso)
+            Segmentación Estratégica
           </div>
           <h3 className="mt-1 font-heading text-2xl font-extrabold text-[#3B0A5A]">
             Matriz Comparativa: Mercado, Competencia, Target y Audiencia

@@ -20,7 +20,7 @@ export default function Footer() {
           <div className="font-heading text-sm font-bold text-[#FFE178]">
             Autor: {BRAND_META.author}
           </div>
-          <div className="mt-1">Branding y Gestión de Medios Digitales · Propuesta B Oficial</div>
+          <div className="mt-1">Branding y Gestión de Medios Digitales · Identidad Oficial NewCore</div>
           <div className="mt-3 flex flex-wrap gap-4 sm:justify-end">
             <a href="#branding" className="hover:text-[#FFE178]">Branding</a>
             <a href="#look-feel" className="hover:text-[#FFE178]">Look & Feel</a>

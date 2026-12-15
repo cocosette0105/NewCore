@@ -7,7 +7,7 @@ const QUICK_CARDS = [
     href: '#branding',
     num: '01',
     title: 'Branding Estratégico',
-    desc: 'Taxonomía, 3 ejes, 5 principios, FODA corporativo, matriz Slack y Buyer Persona.',
+    desc: 'Taxonomía, 3 ejes, 5 principios, FODA corporativo, matriz de segmentación y Buyer Persona.',
     icon: Layers,
     color: 'border-t-[#3B0A5A]',
   },
@@ -82,7 +82,7 @@ export default function Hero() {
                   Metáfora del Prisma (1660)
                 </span>
                 <span className="rounded-full bg-[#5F9DF7]/25 px-2.5 py-0.5 text-[11px] font-semibold text-white">
-                  Propuesta B · Oficial
+                  Identidad Oficial
                 </span>
               </div>
               <div className="flex flex-col items-center rounded-2xl bg-[#3B0A5A]/70 p-6 text-center">
@@ -92,7 +92,7 @@ export default function Hero() {
                   className="h-20 w-auto"
                 />
                 <p className="mt-4 text-xs leading-relaxed text-slate-200">
-                  Un problema complejo entra al <strong className="text-[#FFE178]">núcleo central</strong> y se refracta en tres soluciones modulares: <span className="font-semibold text-white">Académica</span>, <span className="font-semibold text-[#5F9DF7]">Administrativa</span> y <span className="font-semibold text-[#FFE178]">Comunicacional</span>.
+                  Un problema complejo entra al <strong className="text-[#FFE178]">núcleo central</strong> y se refracta en tres soluciones modulares: <span className="font-semibold text-white">Académica</span>, <span className="font-semibold text-[#93C5FD]">Administrativa</span> y <span className="font-semibold text-[#FFE178]">Comunicacional</span>.
                 </p>
               </div>
             </div>
