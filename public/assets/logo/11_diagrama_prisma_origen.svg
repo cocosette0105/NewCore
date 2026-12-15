@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2D0746"/>
+      <stop offset="60%" stop-color="#3B0A5A"/>
+      <stop offset="100%" stop-color="#1746A2"/>
+    </linearGradient>
+    <linearGradient id="prismGlass" x1="420" y1="100" x2="580" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#5F9DF7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect x="0" y="0" width="1000" height="420" rx="24" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="972" height="392" rx="18" stroke="#5F9DF7" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Encabezado superior -->
+  <rect x="34" y="30" width="338" height="28" rx="14" fill="#1746A2"/>
+  <text x="203" y="49" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFE178" letter-spacing="0.8">CONCEPTO INICIAL / INSPIRACIÓN (1660)</text>
+
+  <rect x="650" y="30" width="316" height="28" rx="14" fill="#1746A2"/>
+  <text x="808" y="49" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="0.6">ESPECTRO QUE SALE · SOLUCIONES</text>
+
+  <!-- Bloque Izquierdo: Luz Blanca -> Problema Complejo -->
+  <rect x="34" y="96" width="286" height="114" rx="14" fill="#0F172A" fill-opacity="0.42" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.2"/>
+  <rect x="50" y="110" width="176" height="22" rx="11" fill="#FFFFFF"/>
+  <text x="138" y="125" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#3B0A5A">LUZ BLANCA QUE ENTRA</text>
+  <text x="50" y="156" font-family="Montserrat, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Problema complejo</text>
+  <text x="50" y="177" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">Procesos universitarios lentos,</text>
+  <text x="50" y="195" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#E2E8F0">manuales y fragmentados.</text>
+
+  <!-- Haz de luz blanca incidente -->
+  <line x1="250" y1="252" x2="424" y2="198" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-opacity="0.25"/>
+  <line x1="250" y1="252" x2="424" y2="198" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round"/>
+  <polygon points="432,195 415,193 420,206" fill="#FFFFFF"/>
+  <text x="315" y="254" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF" transform="rotate(-17 315 254)">Haz complejo →</text>
+
+  <!-- Dispersión interna dentro del prisma -->
+  <polygon points="432,196 544,178 564,234" fill="#FFFFFF" fill-opacity="0.22"/>
+
+  <!-- Prisma clásico central -->
+  <polygon points="496,86 392,272 600,272" fill="url(#prismGlass)" stroke="#93C5FD" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="496,94 402,267 590,267" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Etiqueta del Prisma: NewCore -->
+  <rect x="396" y="286" width="200" height="58" rx="14" fill="#FF731D"/>
+  <text x="496" y="308" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFE178" letter-spacing="0.6">EL PRISMA · NEWCORE</text>
+  <text x="496" y="328" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Núcleo que recibe y ordena</text>
+
+  <!-- Haces refractados de salida (3 colores oficiales) -->
+  <line x1="546" y1="180" x2="652" y2="132" stroke="#FFE178" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="660,128 643,128 649,140" fill="#FFE178"/>
+
+  <line x1="560" y1="204" x2="652" y2="204" stroke="#FF731D" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="660,204 645,197 645,211" fill="#FF731D"/>
+
+  <line x1="572" y1="228" x2="652" y2="276" stroke="#5F9DF7" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="660,280 649,266 643,278" fill="#5F9DF7"/>
+
+  <!-- 3 Tarjetas de Soluciones Modulares -->
+  <rect x="668" y="96" width="298" height="58" rx="12" fill="#0F172A" fill-opacity="0.48" stroke="#FFE178" stroke-width="1.5"/>
+  <circle cx="690" cy="125" r="7" fill="#FFE178"/>
+  <text x="708" y="121" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFE178">Gestión Académica</text>
+  <text x="708" y="140" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#E2E8F0">Control de estudios, horarios y aulas</text>
+
+  <rect x="668" y="175" width="298" height="58" rx="12" fill="#0F172A" fill-opacity="0.48" stroke="#FF731D" stroke-width="1.5"/>
+  <circle cx="690" cy="204" r="7" fill="#FF731D"/>
+  <text x="708" y="200" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Gestión Administrativa</text>
+  <text x="708" y="219" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#E2E8F0">Inscripciones ágiles, pagos y solvencias</text>
+
+  <rect x="668" y="254" width="298" height="58" rx="12" fill="#0F172A" fill-opacity="0.48" stroke="#5F9DF7" stroke-width="1.5"/>
+  <circle cx="690" cy="283" r="7" fill="#5F9DF7"/>
+  <text x="708" y="279" font-family="Montserrat, Arial, sans-serif" font-size="14" font-weight="800" fill="#93C5FD">Comunicación Institucional</text>
+  <text x="708" y="298" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="500" fill="#E2E8F0">Carnet digital, alertas y comunidad</text>
+
+  <!-- Pie sintético -->
+  <line x1="34" y1="362" x2="966" y2="362" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="500" y="388" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="13" font-weight="700" fill="#CBD5E1">
+    Problema complejo (Luz blanca)   →   Prisma (NewCore)   →   Múltiples soluciones modulares (Espectro)
+  </text>
+</svg>

@@ -9,6 +9,8 @@ import {
   MessageSquare,
   CheckCircle2,
   AlertTriangle,
+  ArrowRight,
+  Sparkles,
 } from 'lucide-react';
 import {
   BRAND_META,
@@ -113,6 +115,112 @@ export default function BrandingSection() {
           <p className="mt-1.5 text-xs leading-relaxed text-slate-100 sm:text-sm">
             {BRAND_META.promise}
           </p>
+        </div>
+      </div>
+
+      {/* 1c. Origen Conceptual y Evolución de Marca (Antes -> Después) */}
+      <div className="mt-6 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
+        <div className="flex flex-col gap-2 border-b border-slate-200 pb-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <span className="inline-flex items-center gap-1.5 font-heading text-xs font-bold uppercase tracking-wider text-[#FF731D]">
+              <Sparkles className="h-3.5 w-3.5" />
+              Metáfora de Isaac Newton (1660) &amp; Rebranding
+            </span>
+            <h3 className="mt-1 font-heading text-xl font-extrabold text-[#3B0A5A]">
+              Origen Conceptual y Evolución de Marca (Antes → Después)
+            </h3>
+          </div>
+          <span className="inline-block self-start rounded-full bg-[#EFF6FF] px-3 py-1 font-heading text-[11px] font-bold text-[#1746A2] sm:self-auto">
+            Principio: mantenimiento y mejora de la marca
+          </span>
+        </div>
+
+        <div className="mt-5 grid items-stretch gap-5 lg:grid-cols-12">
+          {/* Antes: Concepto Inicial / Inspiración */}
+          <div className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-[#F8FAFC] p-4 lg:col-span-6">
+            <div>
+              <span className="inline-block rounded-full bg-[#3B0A5A] px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-wider text-[#FFE178]">
+                Concepto Inicial / Inspiración
+              </span>
+              <div className="mt-3 overflow-hidden rounded-xl border border-slate-200 bg-[#2D0746]">
+                <img
+                  src="./assets/logo/11_diagrama_prisma_origen.svg"
+                  alt="Diagrama conceptual del prisma de Newton: Problema complejo entra, NewCore ordena y salen soluciones modulares"
+                  className="h-auto w-full object-contain"
+                />
+              </div>
+            </div>
+
+            <div className="mt-4 grid gap-2 sm:grid-cols-3">
+              <div className="rounded-xl border border-slate-200 bg-white p-2.5">
+                <span className="block font-heading text-[10px] font-extrabold uppercase text-[#3B0A5A]">
+                  Luz blanca que entra
+                </span>
+                <p className="mt-0.5 text-[11px] leading-snug text-slate-600">
+                  <strong className="text-slate-900">Problema complejo:</strong> procesos lentos, manuales y fragmentados.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#FF731D]/30 bg-[#FFF7ED] p-2.5">
+                <span className="block font-heading text-[10px] font-extrabold uppercase text-[#C2410C]">
+                  El prisma
+                </span>
+                <p className="mt-0.5 text-[11px] leading-snug text-slate-700">
+                  <strong className="text-slate-900">NewCore:</strong> núcleo tecnológico que recibe y ordena la complejidad.
+                </p>
+              </div>
+              <div className="rounded-xl border border-[#5F9DF7]/40 bg-[#EFF6FF] p-2.5">
+                <span className="block font-heading text-[10px] font-extrabold uppercase text-[#1746A2]">
+                  Espectro que sale
+                </span>
+                <p className="mt-0.5 text-[11px] leading-snug text-slate-700">
+                  <strong className="text-slate-900">Soluciones modulares:</strong> académica, administrativa y comunicacional.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Conector central Evolución */}
+          <div className="flex flex-col items-center justify-center gap-1.5 py-1 lg:col-span-1">
+            <div className="flex h-11 w-11 items-center justify-center rounded-full bg-[#FF731D] text-white shadow-sm">
+              <ArrowRight className="h-5 w-5 rotate-90 lg:rotate-0" />
+            </div>
+            <span className="text-center font-heading text-[10px] font-extrabold uppercase tracking-wider text-[#FF731D]">
+              Evolución
+            </span>
+          </div>
+
+          {/* Después: Identificador Oficial Actual */}
+          <div className="flex flex-col justify-between rounded-2xl border-2 border-[#1746A2]/25 bg-gradient-to-br from-white to-[#EFF6FF] p-4 lg:col-span-5">
+            <div>
+              <span className="inline-block rounded-full bg-[#1746A2] px-3 py-1 font-heading text-[11px] font-bold uppercase tracking-wider text-white">
+                Identificador Oficial Actual (Núcleo Prismático)
+              </span>
+              <div className="mt-3 flex flex-col items-center justify-center gap-3 rounded-xl border border-slate-200 bg-white p-5">
+                <img
+                  src="./assets/logo/01_imagotipo_color_horizontal.svg"
+                  alt="Identificador Oficial Actual NewCore - Núcleo Prismático"
+                  className="h-16 w-auto object-contain"
+                />
+                <div className="flex items-center gap-3 rounded-lg bg-[#F8FAFC] px-3 py-1.5 text-[11px] font-semibold text-slate-600">
+                  <img
+                    src="./assets/logo/08_isotipo_color.svg"
+                    alt="Isotipo a escala mínima"
+                    className="h-6 w-6 object-contain"
+                  />
+                  <span>Legibilidad verificada desde 24×24 px</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="mt-4 rounded-xl border border-slate-200 bg-white p-3.5">
+              <h4 className="font-heading text-xs font-extrabold uppercase tracking-wide text-[#3B0A5A]">
+                Justificación del Rebranding
+              </h4>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-600">
+                Bajo el principio de <strong>mantenimiento y mejora de la marca a lo largo del tiempo</strong>, evolucionamos de una metáfora literal del prisma hacia una geometría sintética (<em>Núcleo Prismático</em>) que garantiza lectura nítida a <strong>24×24 px</strong>, alto contraste sobre fondos oscuros (&gt;10:1) y solidez institucional B2B.
+              </p>
+            </div>
+          </div>
         </div>
       </div>
 
